@@ -1,0 +1,313 @@
+{
+  "fps": 25,
+  "width": 1920,
+  "height": 1080,
+  "total_duration": 20.096,
+  "shot_count": 38,
+  "shots": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 1.28,
+      "duration": 1.28,
+      "is_long_hero": true,
+      "is_finale": false
+    },
+    {
+      "index": 2,
+      "start": 1.28,
+      "end": 2.32,
+      "duration": 1.04,
+      "is_long_hero": true,
+      "is_finale": false
+    },
+    {
+      "index": 3,
+      "start": 2.32,
+      "end": 3.36,
+      "duration": 1.04,
+      "is_long_hero": true,
+      "is_finale": false
+    },
+    {
+      "index": 4,
+      "start": 3.36,
+      "end": 3.8,
+      "duration": 0.44,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 5,
+      "start": 3.8,
+      "end": 4.04,
+      "duration": 0.24,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 6,
+      "start": 4.04,
+      "end": 4.28,
+      "duration": 0.24,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 7,
+      "start": 4.28,
+      "end": 4.8,
+      "duration": 0.52,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 8,
+      "start": 4.8,
+      "end": 5.4,
+      "duration": 0.6,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 9,
+      "start": 5.4,
+      "end": 5.92,
+      "duration": 0.52,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 10,
+      "start": 5.92,
+      "end": 6.48,
+      "duration": 0.56,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 11,
+      "start": 6.48,
+      "end": 7.08,
+      "duration": 0.6,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 12,
+      "start": 7.08,
+      "end": 7.6,
+      "duration": 0.52,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 13,
+      "start": 7.6,
+      "end": 8.16,
+      "duration": 0.56,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 14,
+      "start": 8.16,
+      "end": 8.76,
+      "duration": 0.6,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 15,
+      "start": 8.76,
+      "end": 9.08,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 16,
+      "start": 9.08,
+      "end": 9.48,
+      "duration": 0.4,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 17,
+      "start": 9.48,
+      "end": 9.8,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 18,
+      "start": 9.8,
+      "end": 10.24,
+      "duration": 0.44,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 19,
+      "start": 10.24,
+      "end": 10.72,
+      "duration": 0.48,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 20,
+      "start": 10.72,
+      "end": 11.04,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 21,
+      "start": 11.04,
+      "end": 11.44,
+      "duration": 0.4,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 22,
+      "start": 11.44,
+      "end": 11.76,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 23,
+      "start": 11.76,
+      "end": 12.08,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 24,
+      "start": 12.08,
+      "end": 12.52,
+      "duration": 0.44,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 25,
+      "start": 12.52,
+      "end": 12.8,
+      "duration": 0.28,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 26,
+      "start": 12.8,
+      "end": 13.04,
+      "duration": 0.24,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 27,
+      "start": 13.04,
+      "end": 13.36,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 28,
+      "start": 13.36,
+      "end": 13.68,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 29,
+      "start": 13.68,
+      "end": 13.96,
+      "duration": 0.28,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 30,
+      "start": 13.96,
+      "end": 14.28,
+      "duration": 0.32,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 31,
+      "start": 14.28,
+      "end": 14.52,
+      "duration": 0.24,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 32,
+      "start": 14.52,
+      "end": 14.8,
+      "duration": 0.28,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 33,
+      "start": 14.8,
+      "end": 15.08,
+      "duration": 0.28,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 34,
+      "start": 15.08,
+      "end": 15.36,
+      "duration": 0.28,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 35,
+      "start": 15.36,
+      "end": 15.6,
+      "duration": 0.24,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 36,
+      "start": 15.6,
+      "end": 15.8,
+      "duration": 0.2,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 37,
+      "start": 15.8,
+      "end": 16.0,
+      "duration": 0.2,
+      "is_long_hero": false,
+      "is_finale": false
+    },
+    {
+      "index": 38,
+      "start": 16.0,
+      "end": 20.096,
+      "duration": 4.096,
+      "is_long_hero": true,
+      "is_finale": true
+    }
+  ]
+}
